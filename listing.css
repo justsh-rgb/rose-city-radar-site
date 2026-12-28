@@ -1,0 +1,38 @@
+/* One page per listing (e/, p/) and the plain list (all.html). Adds to legal.css, same tokens. */
+.one { max-width: 720px; margin: 0 auto; padding: 40px 24px 72px; }
+.one .eyebrow { line-height: 1.4; }
+.one h1 { font-size: clamp(30px, 6vw, 44px); margin: 12px 0 24px; overflow-wrap: anywhere; }
+.pic { margin: 0 0 24px; }
+.pic img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; background: var(--bg-3); }
+.pic figcaption { margin-top: 8px; font-size: 13px; line-height: 1.45; color: var(--ink-3); }
+.pic figcaption a { color: inherit; }
+.facts { border-top: 1px solid var(--line); margin-bottom: 24px; }
+.facts div { display: grid; grid-template-columns: 72px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.facts dt { font: 600 12px/1.9 var(--font-b); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.facts dd { font-size: 17px; line-height: 1.45; overflow-wrap: anywhere; }
+.facts dd a { color: var(--ink); text-decoration-color: var(--rose); text-underline-offset: 3px; }
+.facts dd span { display: block; color: var(--ink-2); }
+.about { color: var(--ink-2); font-size: 17px; margin-bottom: 24px; max-width: 62ch; }
+.acts { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+.acts .btn { min-height: 48px; }
+.btn.quiet { background: var(--bg-3); color: var(--ink); border: 1px solid var(--line); }
+.btn.quiet:hover { background: var(--bg-2); }
+.check { font-size: 14px; color: var(--ink-3); }
+.onward { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--ink-2); }
+.onward a { color: var(--ink); text-decoration-color: var(--rose); text-underline-offset: 3px; }
+.gone { background: var(--bg-2); border: 1px solid var(--line); border-radius: 12px; padding: 20px 24px; margin-bottom: 24px; }
+.gone b { display: block; font-weight: 600; }
+.gone a { color: var(--ink); text-decoration-color: var(--rose); text-underline-offset: 3px; }
+[hidden] { display: none !important; }
+
+.list { max-width: 760px; padding-bottom: 72px; }
+.list h2 { margin: 48px 0 8px; }
+.list h3 { font: 600 20px/1.3 var(--font-d); margin: 32px 0 4px; }
+.list ul { list-style: none; }
+.list li { border-bottom: 1px solid var(--line); }
+.list li a { display: block; padding: 11px 0; text-decoration: none; line-height: 1.4; }
+.list li a:hover b { color: var(--rose-hover); }
+.list li b { font-weight: 600; }
+.list li span { display: block; font-size: 14px; color: var(--ink-3); }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.jump a { font: 600 14px/1 var(--font-b); padding: 14px 16px; border-radius: 999px; background: var(--bg-3); text-decoration: none; }
